@@ -1,0 +1,14 @@
+Nome_variabile;Descrizione;Tipologia
+ANNO;Anno di dimissione;Numero
+CODICE_ATS;Codice dell’Agenzia di Tutela della Salute di residenza;Testo
+DESCRIZIONE_ATS;Nominativo della ATS di residenza;Testo
+CODICE_MDC;Major Diagnostic Category (categoria diagnostica principale);Testo
+DESCRIZIONE_MDC;Descrizione della MDC;Testo
+CODICE_ACC_DIAGNOSI;Codice ACC di primo livello della diagnosi principale;Testo
+DESCRIZIONE_ACC_DIAGNOSI;Descrizione della diagnosi principale;Testo
+RICOVERI_DO;Ricoveri Degenza Ordinaria;Numero
+DI_CUI_DO_ALTRA_ATS;Ricoveri Ordinari con ATS di residenza diversa da quella di erogazione;Numero
+RICOVERI_DH;Ricoveri Day Hospital;Numero
+DI_CUI_DH_ALTRA_ATS;Ricoveri Day Hospital con ATS di residenza diversa da quella di erogazione;Numero
+RICOVERI_LUNGODEGENZA;Ricoveri di Lungodegenza (Ricoveri Ordinari con dimissione da reparto 60);Numero
+RICOVERI_RIABILITAZIONE;Ricoveri di Riabilitazione (Ricoveri Ordinari con dimissione da reparti 28, 56, 75);Numero
